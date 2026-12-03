@@ -1,13 +1,9 @@
 # F5 BIG-IP Edge Client — Enterprise SSL/TLS VPN & Zero-Trust Network Access for Windows
 
-![OS](https://shields.io)
-![Protocol](https://shields.io)
-![Auth](https://shields.io)
-![Deployment](https://shields.io)
+
 
 **F5 BIG-IP Edge Client** is a standalone **enterprise SSL/TLS VPN and remote access client** for Windows. Built to connect managed and remote endpoints to corporate networks via **F5 BIG-IP Access Policy Manager (APM)** gateways, it establishes encrypted Layer 3 tunnels and per-application tunnels with automated roaming, endpoint posture inspection, and pre-logon machine tunnel support.
 
-[Connection Flow](#vpn-connection--tunnel-architecture) • [Core Features](#enterprise-vpn-capabilities) • [CLI Automation (`f5fpc`)](#command-line-interface-f5fpcexe) • [Silent MSI Deployment](#silent-enterprise-deployment-msi--intune) • [Troubleshooting & FAQ](#troubleshooting--faq)
 
 ---
 
